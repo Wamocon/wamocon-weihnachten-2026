@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>WAMOCON Quiz 2026 erklärt</title>
+<style>
+@font-face{font-family:"Questrial";src:url("../node_modules/@fontsource/questrial/files/questrial-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:"Carlito";src:url("../node_modules/@fontsource/carlito/files/carlito-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:"IBM Plex Mono";src:url("../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#101010;color:#fff}
+body{position:relative;font-family:"Carlito",sans-serif;-webkit-font-smoothing:antialiased}
+#schnee{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#kopf{position:absolute;left:120px;top:92px;height:36px;display:flex;align-items:center;gap:16px;padding-right:20px;background:#101010;font:400 24px/36px "IBM Plex Mono",monospace;color:#cfcfcf}
+#kopf i{display:block;width:10px;height:10px;background:#fff}
+.tafel{position:absolute;top:176px;height:728px;border:1px solid #2b2b2b;border-radius:16px;background:linear-gradient(180deg,#1b1b1b 0%,#151515 100%);overflow:hidden}
+#text{left:120px;width:1000px}
+#bild{left:1160px;width:640px}
+.sz{position:absolute;left:0;top:0;right:0;bottom:0;padding:0 64px;display:flex;flex-direction:column;justify-content:center;gap:28px;visibility:hidden}
+.sz p{font:400 56px/1.22 "Questrial",sans-serif;color:#fff}
+.sz.gross p{font-size:72px;line-height:1.14}
+#bild svg{position:absolute;left:40px;top:84px;width:560px;height:560px;overflow:visible}
+#bild g.g{visibility:hidden}
+.zahl{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;fill:#fff}
+#lauf{position:absolute;left:120px;top:936px;width:1680px;height:2px;background:#2b2b2b}
+#lauf i{display:block;height:2px;width:0;background:#fff}
+#fuss{position:absolute;left:120px;right:120px;top:958px;display:flex;justify-content:space-between;align-items:center;color:#9a9a9a}
+#fuss span{background:#101010;padding-right:16px;font:400 26px/36px "Carlito",sans-serif}
+#fuss b{background:#101010;padding-left:16px;font:400 22px/36px "IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<canvas id="schnee" width="1920" height="1080"></canvas>
+<div id="kopf"><i></i><span id="kap"></span></div>
+<section class="tafel" id="text"></section>
+<section class="tafel" id="bild">
+<svg viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg">
+  <!-- 1 Mission: sechs Planeten, 29 Fragen, die Crew -->
+  <g class="g" id="g0">
+    <circle cx="280" cy="280" r="212" fill="none" stroke="#2e2e2e" stroke-width="2"/>
+    <circle cx="280" cy="280" r="128" fill="none" stroke="#2e2e2e" stroke-width="1.5" stroke-dasharray="2 8"/>
+    <g id="g0p"></g>
+    <circle id="g0c" r="8" fill="#F40E0E"/>
+    <text id="g0n" class="zahl" x="280" y="318" text-anchor="middle" font-size="112">0</text>
+  </g>
+  <!-- 2 Pilot im Uhrzeigersinn, 20 Sekunden -->
+  <g class="g" id="g1">
+    <g id="g1s"></g>
+    <circle id="g1m" r="17" fill="none" stroke="#fff" stroke-width="2.5"/>
+    <circle cx="280" cy="280" r="150" fill="none" stroke="#2e2e2e" stroke-width="12"/>
+    <circle id="g1a" cx="280" cy="280" r="150" fill="none" stroke="#F40E0E" stroke-width="12" pathLength="100" stroke-dasharray="100 100" transform="rotate(-90 280 280)"/>
+    <text id="g1n" class="zahl" x="280" y="318" text-anchor="middle" font-size="112">20</text>
+  </g>
+  <!-- 3 Treffer: 3, 2, 1, Liftoff -->
+  <g class="g" id="g2">
+    <line x1="120" y1="486" x2="440" y2="486" stroke="#545454" stroke-width="2"/>
+    <text id="g2n" class="zahl" x="280" y="330" text-anchor="middle" font-size="200">3</text>
+    <g id="g2r">
+      <line id="g2s" x1="0" y1="84" x2="0" y2="84" stroke="#545454" stroke-width="2" stroke-dasharray="4 10"/>
+      <path id="g2f" d="M-10,34 L0,60 L10,34 Z" fill="#F40E0E"/>
+      <path d="M-20,12 L-34,36 L-20,34 M20,12 L34,36 L20,34" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M0,-58 C17,-36 20,-8 20,34 L-20,34 C-20,-8 -17,-36 0,-58 Z" fill="#151515" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="0" cy="-12" r="7" fill="none" stroke="#fff" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- 4 Fehler und Rettung -->
+  <g class="g" id="g3">
+    <circle id="g3w" cx="200" cy="280" r="82" fill="none" stroke="#F40E0E" stroke-width="3"/>
+    <g id="g3p"><circle r="56" fill="#151515" stroke="#fff" stroke-width="2.5"/><circle r="8" fill="#fff"/></g>
+    <g id="g3r"><circle r="56" fill="#151515" stroke="#fff" stroke-width="2.5"/></g>
+    <g id="g3k" stroke="#fff" stroke-width="2.5" stroke-linecap="round"></g>
+  </g>
+  <!-- 5 Crew-Toast: Pilot steht auf, alle trinken -->
+  <g class="g" id="g4">
+    <circle cx="280" cy="290" r="96" fill="none" stroke="#2e2e2e" stroke-width="2"/>
+    <circle id="g4w" cx="280" cy="110" r="32" fill="none" stroke="#F40E0E" stroke-width="3"/>
+    <g id="g4d"></g>
+  </g>
+  <!-- 6 Joker: genau einmal, Mensch entscheidet -->
+  <g class="g" id="g5">
+    <g id="g5k">
+      <rect x="-110" y="-155" width="220" height="310" rx="18" fill="#151515" stroke="#fff" stroke-width="2.5"/>
+      <text class="zahl" x="-84" y="-108" font-size="30">1×</text>
+      <path id="g5d" d="M0,-56 L40,0 L0,56 L-40,0 Z" fill="#F40E0E"/>
+    </g>
+    <g id="g5h">
+      <circle r="40" fill="#151515" stroke="#fff" stroke-width="2.5"/>
+      <path id="g5c" d="M-17,1 L-5,13 L18,-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100"/>
+    </g>
+  </g>
+  <!-- 7 Crew-Tank 0 bis 18 -->
+  <g class="g" id="g6">
+    <g id="g6t"></g>
+    <rect x="120" y="76" width="160" height="424" rx="20" fill="#151515" stroke="#fff" stroke-width="2.5"/>
+    <clipPath id="g6cp"><rect x="130" y="86" width="140" height="404" rx="12"/></clipPath>
+    <rect id="g6f" x="130" y="490" width="140" height="0" fill="#e6e6e6" clip-path="url(#g6cp)"/>
+    <line x1="84" y1="86" x2="316" y2="86" stroke="#F40E0E" stroke-width="3"/>
+    <text id="g6n" class="zahl" x="486" y="306" text-anchor="end" font-size="120">0</text>
+    <text class="zahl" x="486" y="362" text-anchor="end" font-size="34" style="fill:#9a9a9a">von 18</text>
+  </g>
+  <!-- 8 Landung: Podium und Krone -->
+  <g class="g" id="g7">
+    <line x1="70" y1="470" x2="490" y2="470" stroke="#545454" stroke-width="2"/>
+    <g id="g7b"></g>
+    <path id="g7k" d="M-44,22 L-44,-16 L-22,4 L0,-30 L22,4 L44,-16 L44,22 Z" fill="#F40E0E"/>
+  </g>
+  <!-- 9 Start: Schneestern -->
+  <g class="g" id="g8">
+    <g id="g8a"></g>
+    <circle id="g8c" r="12" fill="#F40E0E"/>
+  </g>
+</svg>
+</section>
+<div id="lauf"><i id="laufi"></i></div>
+<div id="fuss"><span>Weihnachtsfeier bei Nico's Kitchen</span><b>18.12.2026</b></div>
+
+<script>
+(function(){
+'use strict';
+var EIN=0.45, AUS=0.40, FRAGEN=29;
+var NS='http://www.w3.org/2000/svg';
+function $(id){return document.getElementById(id);}
+function kl(x){return x<0?0:(x>1?1:x);}
+function bez(x1,y1,x2,y2){
+  return function(x){
+    if(x<=0)return 0; if(x>=1)return 1;
+    var lo=0,hi=1,t=x,i,xx;
+    for(i=0;i<26;i++){t=(lo+hi)/2; xx=3*(1-t)*(1-t)*t*x1+3*(1-t)*t*t*x2+t*t*t; if(xx<x)lo=t; else hi=t;}
+    return 3*(1-t)*(1-t)*t*y1+3*(1-t)*t*t*y2+t*t*t;
+  };
+}
+var ease=bez(0.22,1,0.36,1);
+function svg(tag,at,parent){var e=document.createElementNS(NS,tag),k; for(k in at)e.setAttribute(k,at[k]); if(parent)parent.appendChild(e); return e;}
+function rad(g){return g*Math.PI/180;}
+
+/* Freigegebenes Skript, je Satz eine Zeile. Szene 1: 29 Fragen (im Quiz nachgezählt: 5+4+6+3+7+4). */
+var SZ=[
+ {n:'Die Mission', z:['Ein Jahr.','Sechs Planeten.','Neunundzwanzig Fragen.','Und nur eine Crew kennt alle Antworten: ihr.']},
+ {n:'Der Pilot', z:['So fliegt ihr die Mission.','Im Uhrzeigersinn ist jeder einmal Pilot.','Der Pilot bekommt eine Frage und zwanzig Sekunden.']},
+ {n:'Der Treffer', z:['Stimmt die Antwort, zählen alle laut herunter: drei, zwei, eins, Liftoff!','Der Pilot trinkt.','Womit, wählt jeder selbst.']},
+ {n:'Die Rettung', z:['Liegt der Pilot daneben, heißt es: Houston, wir haben ein Problem.','Die Crew darf retten.','Gelingt das, stoßen Pilot und Retter an.']},
+ {n:'Der Crew-Toast', z:['Weiß es niemand, steht der Pilot auf und erzählt, was er 2026 gelernt hat.','Danach trinken alle.']},
+ {n:'Der Joker', z:['Einen Joker hat jeder genau einmal: Frag einen Kollegen, als wäre er deine KI.','Die KI prüft, entscheiden musst du selbst.']},
+ {n:'Der Crew-Tank', z:['Jede richtige Antwort füllt den Tank der Crew.','Bei achtzehn Treffern ist die Mission gemeinsam geschafft.']},
+ {n:'Die Landung', z:['Wer am meisten weiß, wird Commander 2027 und schreibt die erste Frage für das nächste Jahr.']},
+ {n:'Der Start', z:['Gläser bereit?','Guten Flug, WAMOCON.'], gross:true}
+];
+
+/* Zeiten: 1 s je 15 Zeichen, je Zeile mindestens 2 s voll lesbar */
+var T=0;
+SZ.forEach(function(s,i){
+  var len=s.z.map(function(x){return x.length;}), sum=0, acc=0.15, D;
+  s.ab=[];
+  len.forEach(function(l){sum+=l; s.ab.push(acc); acc+=Math.max(0.5,0.85*l/15);});
+  D=Math.max(4,sum/15+1.0);
+  len.forEach(function(l,k){var need=Math.max(2,l/15), hat=D-AUS-s.ab[k]-EIN; if(hat<need)D+=need-hat;});
+  s.D=Math.ceil(D*30)/30; s.start=T; T+=s.D; s.len=len;
+});
+var DAUER=Math.ceil((T+1.2)*30)/30;
+
+/* Text aufbauen */
+var textTafel=$('text');
+SZ.forEach(function(s,i){
+  var d=document.createElement('div'); d.className='sz'+(s.gross?' gross':'');
+  s.p=s.z.map(function(z){var p=document.createElement('p'); p.textContent=z; d.appendChild(p); return p;});
+  textTafel.appendChild(d); s.el=d; s.g=$('g'+i);
+});
+
+/* Grafiken */
+var G=[];
+
+var g0p=[]; [26,18,30,16,24,20].forEach(function(r,i){
+  var g=svg('g',{},$('g0p'));
+  svg('circle',{r:r,fill:'#151515',stroke:'#fff','stroke-width':2.5},g);
+  if(i===2)svg('ellipse',{rx:r+14,ry:7,fill:'none',stroke:'#fff','stroke-width':2,transform:'rotate(-18)'},g);
+  if(i===4)svg('circle',{r:6,cx:-6,cy:-5,fill:'none',stroke:'#545454','stroke-width':2},g);
+  g0p.push(g);
+});
+G[0]=function(u,s){
+  g0p.forEach(function(g,i){
+    var e=ease(kl((u-(0.35+i*0.28))/0.5)), a=rad(-90+i*60+u*4);
+    g.setAttribute('transform','translate('+(280+212*Math.cos(a)).toFixed(2)+' '+(280+212*Math.sin(a)).toFixed(2)+') scale('+e.toFixed(4)+')');
+  });
+  var z=kl((u-s.ab[2])/1.6), zo=1-Math.pow(1-z,3), n=$('g0n');
+  n.textContent=String(Math.round(FRAGEN*zo)); n.setAttribute('opacity',kl((u-s.ab[2])/0.3).toFixed(3));
+  var e2=ease(kl((u-s.ab[3])/0.5)), a2=rad(-90+Math.max(0,u-s.ab[3])*22);
+  $('g0c').setAttribute('transform','translate('+(280+128*Math.cos(a2)).toFixed(2)+' '+(280+128*Math.sin(a2)).toFixed(2)+') scale('+e2.toFixed(4)+')');
+};
+
+(function(){var i,a; for(i=0;i<9;i++){a=rad(-90+i*40); svg('circle',{cx:(280+236*Math.cos(a)).toFixed(2),cy:(280+236*Math.sin(a)).toFixed(2),r:7,fill:'#545454'},$('g1s'));}})();
+G[1]=function(u,s){
+  var schritt=0.9, qm=Math.floor((s.ab[2]-s.ab[1])/schritt), q=Math.max(0,u-s.ab[1])/schritt;
+  var pos=q>=qm?qm:Math.floor(q)+ease(kl((q-Math.floor(q))/0.55)), a=rad(-90+pos*40);
+  $('g1m').setAttribute('cx',(280+236*Math.cos(a)).toFixed(2)); $('g1m').setAttribute('cy',(280+236*Math.sin(a)).toFixed(2));
+  var t0=s.ab[2]+0.3, t1=s.D-AUS-0.5, p=kl((u-t0)/(t1-t0));
+  $('g1a').setAttribute('stroke-dasharray',(100*(1-p)).toFixed(3)+' 100');
+  $('g1n').textContent=String(Math.max(0,Math.ceil(20*(1-p)-1e-9)));
+};
+
+G[2]=function(u,s){
+  var t0=1.4, d=0.85, n=$('g2n'), op=0, sc=1, txt='3', i, v;
+  for(i=0;i<3;i++){v=u-(t0+i*d); if(v>=0&&v<d){txt=String(3-i); op=Math.min(kl(v/0.12),kl((d-v)/0.15)); sc=1+0.16*(1-ease(kl(v/0.4)));}}
+  n.textContent=txt; n.setAttribute('opacity',op.toFixed(3));
+  n.setAttribute('transform','translate(280 262) scale('+sc.toFixed(4)+') translate(-280 -262)');
+  var tL=t0+3*d, e=ease(kl((u-tL)/1.7)), y=452-318*e, f=kl((u-tL)/0.25);
+  $('g2r').setAttribute('transform','translate(280 '+y.toFixed(2)+')');
+  var L=(30+22*(1-0.5*e)+5*Math.sin(u*31))*f;
+  $('g2f').setAttribute('d','M-10,34 L0,'+(34+L).toFixed(2)+' L10,34 Z'); $('g2f').setAttribute('opacity',f.toFixed(3));
+  var boden=486-y;
+  $('g2s').setAttribute('y2',Math.max(84,boden).toFixed(2)); $('g2s').setAttribute('opacity',(0.9*kl((boden-90)/30)).toFixed(3));
+};
+
+var g3k=[-105,-90,-75,75,90,105].map(function(w){return {w:rad(w),l:svg('line',{},$('g3k'))};});
+G[3]=function(u,s){
+  var tR=s.ab[1]+0.2, tK=s.ab[2]+0.5;
+  var eR=ease(kl((u-tR)/0.9)), eK=ease(kl((u-tK)/0.45));
+  var xp=200+24*eK, xr=660-288*eR-36*eK;
+  $('g3p').setAttribute('transform','translate('+xp.toFixed(2)+' 280)');
+  $('g3r').setAttribute('transform','translate('+xr.toFixed(2)+' 280)');
+  var w=$('g3w'), wo=kl((u-0.6)/0.3)*(1-kl((u-tR-0.6)/0.4));
+  w.setAttribute('opacity',wo.toFixed(3)); w.setAttribute('r',(82+5*Math.sin((u-0.6)*5.2)).toFixed(2));
+  var eS=ease(kl((u-tK-0.3)/0.5));
+  g3k.forEach(function(o){
+    var r1=40, r2=40+38*eS, c=Math.cos(o.w), si=Math.sin(o.w);
+    o.l.setAttribute('x1',(280+r1*c).toFixed(2)); o.l.setAttribute('y1',(280+r1*si).toFixed(2));
+    o.l.setAttribute('x2',(280+r2*c).toFixed(2)); o.l.setAttribute('y2',(280+r2*si).toFixed(2));
+    o.l.setAttribute('opacity',eS.toFixed(3));
+  });
+};
+
+var g4=[]; (function(){var i,g,f; for(i=0;i<9;i++){g=svg('g',{},$('g4d')); svg('circle',{r:20,fill:'#151515',stroke:'#fff','stroke-width':2.5},g); f=svg('circle',{r:20,fill:'#fff',opacity:0},g); g4.push({g:g,f:f});}})();
+G[4]=function(u,s){
+  var eA=ease(kl((u-0.9)/0.5)), tA=s.ab[1]+0.3;
+  g4.forEach(function(o,i){
+    var a=rad(-90+i*40), r=180+(i===0?40*eA:0);
+    o.g.setAttribute('transform','translate('+(280+r*Math.cos(a)).toFixed(2)+' '+(290+r*Math.sin(a)).toFixed(2)+')');
+    o.f.setAttribute('opacity',ease(kl((u-tA-i*0.14)/0.3)).toFixed(3));
+  });
+  $('g4w').setAttribute('cy',(110-40*eA).toFixed(2)); $('g4w').setAttribute('opacity',eA.toFixed(3));
+};
+
+G[5]=function(u,s){
+  var e=ease(kl((u-0.15)/0.5));
+  $('g5k').setAttribute('transform','translate(250 '+(272+(1-e)*46).toFixed(2)+') rotate('+(-14+8*e).toFixed(2)+')');
+  $('g5d').setAttribute('transform','scale('+ease(kl((u-0.45)/0.45)).toFixed(4)+')');
+  $('g5h').setAttribute('transform','translate(456 420) scale('+ease(kl((u-s.ab[1]-0.1)/0.45)).toFixed(4)+')');
+  $('g5c').setAttribute('stroke-dashoffset',(100*(1-ease(kl((u-s.ab[1]-0.4)/0.5)))).toFixed(2));
+};
+
+(function(){var i,y; for(i=1;i<18;i++){y=490-i*(404/18); svg('line',{x1:92,x2:(i%6===0?112:104),y1:y.toFixed(2),y2:y.toFixed(2),stroke:'#545454','stroke-width':2},$('g6t'));}})();
+G[6]=function(u,s){
+  var t0=0.9, t1=s.D-AUS-1.3, lin=kl((u-t0)/(t1-t0)), h=404*lin, f=$('g6f');
+  f.setAttribute('y',(490-h).toFixed(2)); f.setAttribute('height',h.toFixed(2));
+  $('g6n').textContent=String(Math.floor(18*lin+1e-6));
+};
+
+var B=[{x:96,h:170,t:0.75,n:'2'},{x:222,h:250,t:1.1,n:'1'},{x:348,h:120,t:0.4,n:'3'}];
+B.forEach(function(b){
+  b.r=svg('rect',{x:b.x,width:116,fill:'#151515',stroke:'#fff','stroke-width':2.5},$('g7b'));
+  b.tx=svg('text',{'class':'zahl',x:b.x+58,'text-anchor':'middle','font-size':40},$('g7b')); b.tx.textContent=b.n;
+});
+G[7]=function(u,s){
+  B.forEach(function(b){
+    var e=ease(kl((u-b.t)/0.6)), h=b.h*e;
+    b.r.setAttribute('y',(470-h).toFixed(2)); b.r.setAttribute('height',h.toFixed(2));
+    b.tx.setAttribute('y',(470-h+58).toFixed(2)); b.tx.setAttribute('opacity',kl((e-0.7)/0.3).toFixed(3));
+  });
+  var e2=ease(kl((u-1.9)/0.5)), k=$('g7k');
+  k.setAttribute('transform','translate(280 '+(170-(1-e2)*60).toFixed(2)+')'); k.setAttribute('opacity',e2.toFixed(3));
+};
+
+var g8=[]; (function(){var i,g; for(i=0;i<6;i++){g=svg('g',{transform:'rotate('+(i*60)+')'},$('g8a'));
+  g8.push(svg('path',{d:'M0,-28 L0,-196 M0,-112 L-34,-146 M0,-112 L34,-146 M0,-158 L-22,-180 M0,-158 L22,-180',fill:'none',stroke:'#fff','stroke-width':3,'stroke-linecap':'round',pathLength:100,'stroke-dasharray':'100 100'},g));}})();
+G[8]=function(u,s){
+  g8.forEach(function(p,i){p.setAttribute('stroke-dashoffset',(100*(1-ease(kl((u-0.2-i*0.07)/1.1)))).toFixed(2));});
+  $('g8a').setAttribute('transform','translate(280 280) rotate('+(-24*(1-ease(kl(u/3.2)))).toFixed(3)+')');
+  $('g8c').setAttribute('transform','translate(280 280) scale('+ease(kl((u-1.1)/0.45)).toFixed(4)+')');
+};
+
+/* Schnee: fest aus dem Index gerechnet, Lage nur von t abhängig */
+var cv=$('schnee'), cx=cv.getContext('2d'), FL=[];
+(function(){var i; function r(i,n){var x=Math.sin((i+1)*n)*43758.5453; return x-Math.floor(x);}
+  for(i=0;i<170;i++){var g=1.1+r(i,39.425)*2.9; FL.push({x:r(i,12.9898)*1920,y:r(i,78.233)*1140,g:g,v:26+g*17,f:0.25+r(i,93.989)*0.5,ph:r(i,27.17)*6.283,am:10+r(i,61.7)*22,al:0.16+0.14*g});}})();
+function schnee(t){
+  cx.clearRect(0,0,1920,1080); cx.fillStyle='#fff';
+  for(var i=0;i<FL.length;i++){var f=FL[i], y=((f.y+f.v*t)%1140)-30, x=f.x+Math.sin(t*f.f+f.ph)*f.am;
+    cx.globalAlpha=f.al; cx.beginPath(); cx.arc(x,y,f.g,0,6.2832); cx.fill();}
+  cx.globalAlpha=1;
+}
+
+var kap=$('kap'), laufi=$('laufi');
+function seek(t){
+  t=Math.max(0,Math.min(DAUER,+t||0));
+  var si=SZ.length-1, i;
+  for(i=0;i<SZ.length;i++){if(t<SZ[i].start+SZ[i].D){si=i;break;}}
+  var s=SZ[si], u=t-s.start, letzte=(si===SZ.length-1);
+  var raus=letzte?0:ease(kl((u-(s.D-AUS))/AUS));
+  SZ.forEach(function(x,k){var v=(k===si)?'visible':'hidden'; x.el.style.visibility=v; x.g.style.visibility=v;});
+  s.p.forEach(function(p,k){
+    var e=ease(kl((u-s.ab[k])/EIN));
+    p.style.opacity=(e*(1-raus)).toFixed(4);
+    p.style.transform='translate3d(0,'+((1-e)*22-raus*12).toFixed(2)+'px,0)';
+  });
+  s.g.style.opacity=(ease(kl(u/EIN))*(1-raus)).toFixed(4);
+  G[si](u,s);
+  kap.textContent='Kapitel '+(si+1)+' von '+SZ.length+' · '+s.n;
+  laufi.style.width=(t/DAUER*100).toFixed(3)+'%';
+  schnee(t);
+}
+
+window.DAUER=DAUER;
+window.seek=seek;
+window.SZENEN_INFO=SZ.map(function(s,i){
+  var ende=(i===SZ.length-1)?DAUER-s.start:s.D-AUS;
+  return {nr:i+1,name:s.n,text:s.z.join(' '),start:+s.start.toFixed(3),dauer:+s.D.toFixed(3),
+    zeilen:s.z.map(function(z,k){return {zeichen:s.len[k],ab:+s.ab[k].toFixed(2),lesbar:+(ende-s.ab[k]-EIN).toFixed(2),soll:+Math.max(2,s.len[k]/15).toFixed(2)};}),
+    zeichen:s.len.reduce(function(a,b){return a+b;},0), standzeit:+(ende-s.ab[0]-EIN).toFixed(2)};
+});
+window.pruefe=function(){
+  var out=[], pr=textTafel.getBoundingClientRect();
+  SZ.forEach(function(s,i){
+    seek(s.start+s.D-AUS-0.05);
+    s.p.forEach(function(p,k){var r=p.getBoundingClientRect();
+      if(r.top<pr.top+32||r.bottom>pr.bottom-32||p.scrollWidth>p.clientWidth+1)out.push('Szene '+(i+1)+' Zeile '+(k+1)+' ragt aus der Tafel');});
+  });
+  seek(0); return out;
+};
+window.SCHRIFT_OK=false;
+window.bereit=document.fonts.ready.then(function(){
+  return Promise.all([document.fonts.load('56px "Questrial"'),document.fonts.load('26px "Carlito"'),document.fonts.load('24px "IBM Plex Mono"')]);
+}).then(function(r){
+  window.SCHRIFT_OK=r.every(function(a){return a&&a.length>0;});
+},function(){window.SCHRIFT_OK=false;}).then(function(){
+  var q=new URLSearchParams(location.search); seek(parseFloat(q.get('t'))||0); return true;
+});
+})();
+</script>
+</body>
+</html>

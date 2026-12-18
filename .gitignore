@@ -1,0 +1,15 @@
+# Abhängigkeiten (lokal installiert, nicht versioniert)
+node_modules/
+
+# Betriebssystem und Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Lokale Zugangsdaten
+.env
+.env.*
+*.pem
+*.key

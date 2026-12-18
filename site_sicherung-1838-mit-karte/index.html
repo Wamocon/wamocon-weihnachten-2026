@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101010">
+<title>WAMOCON feiert Weihnachten bei Nico's Kitchen</title>
+<meta name="description" content="Interne Seite zur Weihnachtsfeier der WAMOCON am 18.12.2026: Menü des Abends, Erklärvideo und das WAMOCON-Quiz 2026.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/seite.css">
+</head>
+<body>
+<canvas id="schnee" aria-hidden="true"></canvas>
+<div class="standbild" aria-hidden="true"></div>
+<div class="linie" id="linie" aria-hidden="true"></div>
+
+<header class="kopf">
+  <a class="wortmarke" href="#aperitif" aria-label="WAMOCON, zum Seitenanfang">WAMOCON</a>
+  <span class="mono">Intern · <span class="nurbreit">Weihnachtsfeier · </span>18.12.2026</span>
+</header>
+<div class="hud mono" id="hud" aria-hidden="true">Gang 01 / 04 · Aperitif</div>
+
+<main id="inhalt">
+
+  <!-- 01 Aperitif -->
+  <!-- Titelbild: Anflug von der Weltkarte bis zur Europa-Allee 73. Die Karte entsteht aus dem Schnee. -->
+  <section class="gang hero" id="aperitif" data-gang="Aperitif">
+    <div class="anflug" id="anflug">
+      <div class="kartenfeld" id="kartenfeld" aria-hidden="true">
+        <i class="ecke a"></i><i class="ecke b"></i><i class="ecke c"></i><i class="ecke d"></i>
+        <div class="orte">
+          <div class="ort ort-de" data-ort="de"><i class="ring"></i><span class="mono">Deutschland</span></div>
+          <div class="ort" data-ort="ffm"><i class="punkt"></i><span class="mono">Frankfurt am Main</span></div>
+          <div class="ort ort-frei" data-ort="main"><span class="mono">Main</span></div>
+          <div class="ort" data-ort="ev"><i class="punkt"></i><span class="mono">Europaviertel</span></div>
+          <div class="ort ort-ziel" data-ort="ziel"><span class="mono"><b>Nico’s Kitchen</b>Europa-Allee 73 · 60486 Frankfurt am Main</span></div>
+        </div>
+        <svg class="ersatzpin" viewBox="0 0 120 150" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 132C60 132 22 86 22 56a38 38 0 0 1 76 0c0 30-38 76-38 76z"/><circle cx="60" cy="56" r="14"/><path class="strasse" d="M4 132h112M4 144h112"/></svg>
+        <p class="marke mono"><span id="anflugstufe">Anflug 1 / 5 · Welt</span></p>
+        <p class="marke rechts mono" id="anflughinweis"><span data-flocken>11.000</span> Flocken · langsam scrollen <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1.5v9M2.5 7l3.5 3.5L9.5 7"/></svg></p>
+      </div>
+      <div class="innen">
+        <div class="text">
+          <p class="etikett" data-code>01 · Aperitif</p>
+          <h1 aria-label="WAMOCON feiert Weihnachten bei Nico’s Kitchen"><span class="zeile"><span>WAMOCON feiert</span></span><span class="zeile"><span>Weihnachten bei</span></span><span class="zeile ziel"><span>Nico’s Kitchen</span></span></h1>
+          <p class="adresse mono" id="adresse">Europa-Allee 73 · 60486 Frankfurt am Main</p>
+        </div>
+        <div class="seite">
+          <p class="lead" data-ein>Ein Abend, vier Gänge, eine Crew. Wir spielen unser Jahr 2026 als Quiz nach: sechs Planeten, <span data-fragen>29</span> Fragen und ein gemeinsames Ziel.</p>
+          <div class="taten" data-ein style="--v:1">
+            <a class="knopf" href="#hauptgang" data-start data-wais="oeffnen"><span class="t">Mission starten</span><svg class="lauf" aria-hidden="true"><rect pathLength="100"/></svg></a>
+            <a class="nebentat" href="#vorspeise">Regeln in einer Minute ansehen</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menü des Abends -->
+  <section class="gang" id="menue" data-gang="Aperitif">
+    <div class="innen">
+      <div class="formfeld" data-form="2" data-hy="1" aria-hidden="true">
+        <i class="ecke a"></i><i class="ecke b"></i><i class="ecke c"></i><i class="ecke d"></i>
+        <span class="marke mono">Tafel · Kerzenlicht</span>
+      </div>
+      <div class="karte" data-ein>
+        <div class="karte-innen">
+          <p class="mono">Nico’s Kitchen · Freitag, 18.12.2026</p>
+          <h2>Menü des Abends</h2>
+          <ol class="gaenge">
+            <li><a href="#aperitif"><span class="nr">01</span><span><span class="name">Aperitif</span><span class="was">Ankommen, anstoßen, Plätze im Uhrzeigersinn merken</span></span><span class="pfeil" aria-hidden="true">→</span></a></li>
+            <li><a href="#vorspeise"><span class="nr">02</span><span><span class="name">Vorspeise</span><span class="was">Die acht Crew-Regeln als Video, ohne Sprecher</span></span><span class="pfeil" aria-hidden="true">→</span></a></li>
+            <li><a href="#hauptgang"><span class="nr">03</span><span><span class="name">Hauptgang</span><span class="was">Mission 2026: sechs Planeten, <span data-fragen>29</span> Fragen, sechs Crew-Momente</span></span><span class="pfeil" aria-hidden="true">→</span></a></li>
+            <li><a href="#dessert"><span class="nr">04</span><span><span class="name">Dessert</span><span class="was">2026 in Zahlen, Commander 2027, Crew-Foto</span></span><span class="pfeil" aria-hidden="true">→</span></a></li>
+          </ol>
+        </div>
+        <svg class="stempel" viewBox="0 0 200 200" role="img" aria-label="Prüfstempel: Geprüft und gefeiert, 18.12.2026">
+          <defs><path id="stempelkreis" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+          <circle cx="100" cy="100" r="95" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="100" cy="100" r="56" fill="none" stroke="currentColor" stroke-width="1"/>
+          <text font-family="'IBM Plex Mono',monospace" font-size="13.5" font-weight="500" fill="currentColor"><textPath href="#stempelkreis" textLength="440" lengthAdjust="spacing">Geprüft und gefeiert · 18.12.2026 · WAMOCON ·</textPath></text>
+          <path d="M76 101l16 16 32-36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Vorspeise -->
+  <section class="gang deckend" id="vorspeise" data-gang="Vorspeise">
+    <div class="innen oben">
+      <div class="text">
+        <p class="etikett" data-code>02 · Vorspeise</p>
+        <h2 data-ein>Die Regeln in einer Minute</h2>
+        <p class="lead" data-ein style="--v:1">Ein kurzer Film ohne Sprecher. Der Text steht im Bild, damit ihn am Tisch jeder mitlesen kann. Danach kennt die Crew alle acht Regeln.</p>
+      </div>
+      <figure class="film" data-ein style="--v:1">
+        <video id="film" controls playsinline preload="metadata" poster="assets/video/poster.jpg" aria-label="Erklärvideo: die Crew-Regeln des WAMOCON-Quiz 2026, ohne Sprecher, mit Text im Bild">
+          <source src="assets/video/wamocon-quiz-erklaert_v01.mp4" type="video/mp4">
+        </video>
+        <figcaption class="mono" id="filmnote">Erklärvideo · ohne Sprecher · Text im Bild</figcaption>
+      </figure>
+      <div class="nachlesen">
+        <p class="mono">Zum Nachlesen: die acht Crew-Regeln</p>
+        <ol class="regeln" id="regeln"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Hauptgang -->
+  <section class="gang" id="hauptgang" data-gang="Hauptgang">
+    <div class="innen">
+      <div class="text">
+        <p class="etikett" data-code>03 · Hauptgang</p>
+        <h2 data-ein>Mission 2026: Flug durch das WAMOCON-Universum</h2>
+        <p class="lead" data-ein style="--v:1">Sechs Planeten, <span data-fragen>29</span> Fragen, sechs Crew-Momente und ein gemeinsames Ziel. Gebaut mit Claude, wie fast alles in diesem Jahr.</p>
+      </div>
+      <div class="formfeld" data-form="3" data-hy="1" aria-hidden="true">
+        <i class="ecke a"></i><i class="ecke b"></i><i class="ecke c"></i><i class="ecke d"></i>
+        <span class="marke mono">Sechs Planeten · eine Umlaufbahn</span>
+      </div>
+      <ol class="planeten" id="planeten"></ol>
+      <div class="stand" data-ein>
+        <div class="tank">
+          <p class="mono"><span>Crew-Tank</span> · <span id="tankzahl">0 von 18</span> · <span id="standtext">Noch nicht gestartet</span></p>
+          <div class="balken" role="img" aria-label="Füllstand des Crew-Tanks"><i id="tankbalken"></i></div>
+        </div>
+        <button type="button" class="knopf" data-start data-wais="oeffnen"><span class="t">Mission starten</span><svg class="lauf" aria-hidden="true"><rect pathLength="100"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Dessert -->
+  <section class="gang" id="dessert" data-gang="Dessert">
+    <div class="innen">
+      <div class="text">
+        <p class="etikett" data-code>04 · Dessert</p>
+        <h2 data-ein>2026 in Zahlen</h2>
+        <p class="lead" data-ein style="--v:1" id="dessertnote">Das Dessert wird nach der Landung serviert. Bis dahin bleiben die Zahlen verdeckt, denn sie sind Teil des Quiz.</p>
+      </div>
+      <ul class="zahlen zu" id="zahlen" data-ein></ul>
+      <div class="formfeld breit" data-form="4" data-hy="0.25" aria-hidden="true">
+        <i class="ecke a"></i><i class="ecke b"></i><i class="ecke c"></i><i class="ecke d"></i>
+      </div>
+      <div class="schluss">
+        <h2 data-ein>Frohe Weihnachten, WAMOCON.</h2>
+        <p class="lead" data-ein style="--v:1" id="commander">Wer am meisten richtig hat, wird Commander 2027 und schreibt die erste Frage im Quiz 2027.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <span class="mono">WAMOCON GmbH · Interne Seite zur Weihnachtsfeier 2026 · für Suchmaschinen gesperrt</span>
+  <a class="mono" href="https://www.wamocon.com/">Zur Hauptseite</a>
+</footer>
+
+<!-- Quiz als Bühne über der Seite -->
+<div id="quiz" class="quiz" hidden role="dialog" aria-modal="true" aria-label="WAMOCON Quiz 2026" data-station="-1" data-typ="start" data-schritt="0">
+  <div class="q-kopf">
+    <div class="q-ort"><span class="q-marke">WAMOCON Quiz 2026</span><span id="q-wo" class="mono"></span></div>
+    <div class="q-werkzeug">
+      <button type="button" class="q-w" id="q-joker" data-wais="joker" aria-pressed="false"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"/></svg><span>Joker</span><kbd>J</kbd></button>
+      <button type="button" class="q-w" id="q-stimme" data-wais="stimme" aria-pressed="false"><span>Stimme</span><kbd>S</kbd></button>
+      <button type="button" class="q-w" id="q-voll" data-wais="vollbild"><span>Vollbild</span><kbd>F</kbd></button>
+      <button type="button" class="q-w" id="q-neu" data-wais="neustart"><span>Neustart</span></button>
+      <button type="button" class="q-w" id="q-zu" data-wais="schliessen"><span>Schließen</span><kbd>Esc</kbd></button>
+    </div>
+    <div class="q-fort" aria-hidden="true"><i id="q-prog"></i></div>
+  </div>
+  <div class="q-buehne" id="q-main" aria-live="polite"></div>
+  <div class="q-fuss">
+    <div class="q-crew" id="q-crew"></div>
+    <div class="q-nav">
+      <button type="button" class="q-w" id="q-zur" data-wais="zurueck"><span>Zurück</span></button>
+      <button type="button" class="knopf" id="q-wei" data-wais="weiter"><span class="t">Weiter</span></button>
+    </div>
+  </div>
+  <div class="q-ov" id="q-ov" aria-live="assertive"></div>
+  <div class="q-konfetti" id="q-konf" aria-hidden="true"></div>
+</div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/karte-daten.js"></script>
+<script src="js/buehne.js"></script>
+</body>
+</html>
